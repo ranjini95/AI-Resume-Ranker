@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#FF5733"              # buttons, highlights
+backgroundColor = "#F5F5F5"           # main background
+secondaryBackgroundColor = "#FFFFFF"  # sidebar background
+textColor = "#000000"                  # text
+font = "sans serif"
